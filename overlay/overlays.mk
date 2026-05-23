@@ -21,6 +21,7 @@ PRODUCT_PACKAGES += \
     FontOnePlusSansOverlay  \
     FontOppoSansOverlay \
     FontUrbanistOverlay \
+    GoogleDialerOverlayCustom \
     ParanoidLauncherOverlay \
     PixelThemesStub
 
